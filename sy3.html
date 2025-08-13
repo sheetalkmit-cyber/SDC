@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meat charset="UFT-8">
+        <meat name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login</title>
+    </head>
+    <body>
+        <div>
+        <textarea placeholder="Enter username" id="username" rows="1"></textarea>
+        </div>
+        <div>
+        <textarea placeholder="Enter password" id="password" rows="1"></textarea>
+        </div>
+        <div> 
+            <button onclick="login();">Login</button>
+        </div>
+        <p class="result" ></p>
+                
+        <script>
+            function login(){
+                const userName=document.getElementById('username').value;
+                const passWord=document.getElementById('password').value;
+                userName.toUpperCase();
+                if (userName==='24BD1A05GY' && passWord==='Kmit123$'){
+                document.querySelector('.result').innerHTML='Login Succesafull';
+                }
+                else{
+                document.querySelector('.result').innerHTML='Incorrect username or password';
+                }
+            }
+
+        </script>
+    </body>
+    </html>    
+
